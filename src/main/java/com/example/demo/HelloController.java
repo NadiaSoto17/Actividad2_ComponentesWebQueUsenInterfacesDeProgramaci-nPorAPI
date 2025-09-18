@@ -10,4 +10,20 @@ public class HelloController {
     public String hello() {
         return "Hello, World!";
     }
+
+    @PostMapping
+    public String posthello() {
+        return "Created item";
+    }
+
+    @PutMapping("/{id}")
+    public String putHello(@PathVariable String id) {
+        return "Updated item with id: " + id;
+    }
+
+    @DeleteMapping("/{id}")
+    public String deleteHello(@PathVariable String id) {
+        return "Deleted item with id: " + id;
+    }
+
 }
